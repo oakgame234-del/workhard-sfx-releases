@@ -1,13 +1,18 @@
 {
-  "version": "1.1.3",
-  "notes": "ซิงค์ฟุตเทจ: หลายกล้องตรงกันเองด้วยเสียง · วางลิงก์ YouTube / TikTok / Facebook / X ได้การ์ดเสียงทันที · คีย์ลัดเพิ่ม · รองรับไฟล์ .m4a .flac .ogg .aiff · แก้เลือกหลายไฟล์แล้วขึ้นว่าไฟล์ไม่ถูกต้อง",
-  "downloadUrl": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.3/WorkHard_SFX_Win_1.1.3.zip",
-  "sha256": "2226423c84e513f0a440aa904c40fac116a979fec67f39013313bc36d51acf0b",
-  "size": 4368227,
-  "downloadUrlMac": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.3/WorkHard_SFX_Mac_1.1.3.zip",
-  "sha256Mac": "a96bf0aea5b50433404352c61efd155c190a8fbc777e594c35c8085d39913539",
-  "sizeMac": 2449253,
+  "version": "1.1.3.1",
+  "notes": "แก้บัค: กดเสียงแล้วไม่ลงไทม์ไลน์ (เอาฟีเจอร์ยิงการ์ดออก) · หิมะตกช่วงคริสต์มาส ปิดได้ที่เมนู ⋯",
+  "downloadUrl": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.3.1/WorkHard_SFX_Win_1.1.3.1.zip",
+  "sha256": "9ad34920ae8a95fba7159c0877bc4b2c29406c2a6dc617a466a603daff147fcc",
+  "size": 4390712,
+  "downloadUrlMac": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.3.1/WorkHard_SFX_Mac_1.1.3.1.zip",
+  "sha256Mac": "70398e585968c16a502298ce9d8f37940f78279c79f8b3bab27572ad92fad3f3",
+  "sizeMac": 2460810,
   "older": [
+    {
+      "version": "1.1.3",
+      "downloadUrl": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.3/WorkHard_SFX_Win_1.1.3.zip",
+      "downloadUrlMac": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.3/WorkHard_SFX_Mac_1.1.3.zip"
+    },
     {
       "version": "1.1.2.2",
       "downloadUrl": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.2.2/WorkHard_SFX_Win_1.1.2.2.zip",
@@ -17,11 +22,6 @@
       "version": "1.1.2.1",
       "downloadUrl": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.2.1/WorkHard_SFX_Win_1.1.2.1.zip",
       "downloadUrlMac": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.2.1/WorkHard_SFX_Mac_1.1.2.1.zip"
-    },
-    {
-      "version": "1.1.2",
-      "downloadUrl": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.2/WorkHard_SFX_Win_1.1.2.zip",
-      "downloadUrlMac": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.2/WorkHard_SFX_Mac_1.1.2.zip"
     }
   ]
 }
