@@ -2,11 +2,11 @@
   "version": "1.1.3.1",
   "notes": "แก้บัค: กดเสียงแล้วไม่ลงไทม์ไลน์ (เอาฟีเจอร์ยิงการ์ดออก) · หิมะตกช่วงคริสต์มาส ปิดได้ที่เมนู ⋯",
   "downloadUrl": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.3.1/WorkHard_SFX_Win_1.1.3.1.zip",
-  "sha256": "9ad34920ae8a95fba7159c0877bc4b2c29406c2a6dc617a466a603daff147fcc",
-  "size": 4390712,
+  "sha256": "4bef9fd5befd5c23fab6fbee5d738370635c4d53801a88312575cc963d83a31a",
+  "size": 4393397,
   "downloadUrlMac": "https://github.com/oakgame234-del/workhard-sfx-releases/releases/download/v1.1.3.1/WorkHard_SFX_Mac_1.1.3.1.zip",
-  "sha256Mac": "70398e585968c16a502298ce9d8f37940f78279c79f8b3bab27572ad92fad3f3",
-  "sizeMac": 2460810,
+  "sha256Mac": "0ee335f07090ee0b8442a4fd814d371242db64b7c99c628b8f8a04663ce33ca4",
+  "sizeMac": 2462121,
   "older": [
     {
       "version": "1.1.3",
